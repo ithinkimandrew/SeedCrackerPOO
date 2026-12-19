@@ -10,7 +10,8 @@
   <img src="https://img.shields.io/badge/License-MIT-94a3b8?style=for-the-badge" alt="MIT License"/>
 </p>
 
-**SeedCrackerPOO** is a client-side Fabric mod ported from [SeedCrackerX](https://github.com/19MisterX98/seedcrackerX) to **Minecraft 26.4**. It passively scans loaded chunks for world generation features (structures, decorators, and biomes) and cracks the world seed in singleplayer or multiplayer.
+**SeedCrackerPOO** is a client-side Fabric mod ported from [SeedCrackerX](https://github.com/19MisterX98/seedcrackerX) to **Minecraft 26.4**. It passively scans loaded chunks for world generation features (structures, decorators, and biomes) and cracks the world seed in singleplayer or multiplayer. 3701101294055835689
+
 
 ---
 
