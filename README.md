@@ -40,6 +40,35 @@
 ---
 
 <p>
+  <img src="assets/headers/usage.svg" alt="How to Use" width="600"/>
+</p>
+
+### Passive Seed Cracking
+
+1. Join a singleplayer or multiplayer world in Minecraft `26.4`. SeedCrackerPOO starts scanning loaded chunks automatically while active.
+2. Explore the world until the mod detects enough structures (such as desert temples, jungle temples, buried treasures, witch huts, ocean monuments, shipwrecks, igloos, pillager outposts, end cities, or trial chambers) and decorators (dungeons, desert wells, emerald ores, end pillars, end gateways, warped fungi).
+3. Detected features are outlined in-world. Once enough structure bits are collected, the cracker automatically computes candidate structure seeds and narrows them down to the world seed using decorator/biome data.
+4. Note for **26.4**: because Minecraft `26.4` no longer sends a hashed biome seed in `CommonPlayerSpawnInfo`, you may need to collect a few extra biomes (enable the Biome finder in the GUI if needed) or decorators after structure seeds are found.
+
+### Commands
+
+All commands use the `/seedcracker` prefix:
+
+| Command | Description |
+| :--- | :--- |
+| `/seedcracker gui` | Opens the Cloth Config settings and seed info screen |
+| `/seedcracker cracker <ON\|OFF>` | Enables or disables passive chunk scanning |
+| `/seedcracker render outlines <OFF\|ON\|XRAY>` | Controls how detected feature outlines are rendered |
+| `/seedcracker finder ...` | Toggles individual structure, decorator, or biome finders |
+| `/seedcracker data bits` | Shows how many structure bits have been collected |
+| `/seedcracker data restore` | Restores saved structures from a previous session on the same server/world |
+| `/seedcracker data clear` | Clears all collected seed and structure data |
+| `/seedcracker version <version>` | Sets the target Minecraft version for seedfinding |
+| `/seedcracker database` | Opens the community seed database |
+
+---
+
+<p>
   <img src="assets/headers/changes.svg" alt="Minecraft 26.4 Port Changes" width="600"/>
 </p>
 
